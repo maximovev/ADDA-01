@@ -770,6 +770,48 @@
 		)
 	)
 	(sheet
+		(at 125.73 325.12)
+		(size 54.61 49.53)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "3f66995a-e7e2-46b2-bd2b-454498c23e43")
+		(property "Sheetname" "DAC_AK4497"
+			(at 125.73 324.4084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "DAC_AK4497.kicad_sch"
+			(at 125.73 375.2346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "adX"
+				(path "/c84ded0c-acc2-4c2a-9c6d-87b68f933366"
+					(page "12")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 185.42 218.44)
 		(size 55.88 44.45)
 		(exclude_from_sim no)
